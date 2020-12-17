@@ -1,1 +1,3 @@
-Welcome to the theos-install-guides wiki!
+## Installation Guides
+- **[[Linux|Installation-Linux]]**
+- **[[Windows|Installation-Windows]]**
