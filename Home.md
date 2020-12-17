@@ -1,3 +1,3 @@
 ## Installation Guides
-- **[[Linux|Installation-Linux]]**
-- **[[Windows|Installation-Windows]]**
+- **[[Linux|Installation-on-Linux]]**
+- **[[Windows|Installation-on-Windows]]**
